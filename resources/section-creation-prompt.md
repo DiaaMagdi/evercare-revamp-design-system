@@ -53,15 +53,16 @@ Create a **browser-viewable HTML preview containing all 3 concepts**. The render
 
 - Use a clearly labeled concept switcher to compare the three directions in the same preview area.
 - Provide desktop and mobile preview controls that change the section's actual viewport width so responsive layouts can be evaluated. Do not simply shrink a desktop layout.
-- Render each concept with the actual proposed UX copy, realistic spacing, typography, imagery, and component states. Give it enough visual fidelity to judge the design.
+- Render each concept with the actual proposed UX copy: headline, supporting copy, labels, supported proof, CTA, and microcopy where useful. Use realistic spacing, typography, imagery, and component states, with enough visual fidelity to judge the design. Clearly mark missing factual content with specific placeholders, such as `[Verified customer testimonial needed]`.
 - Use the accessible design system's actual fonts, tokens, and components where available. Keep each concept's styles isolated from the preview controls and the other concepts.
 - Use existing assets where available. For missing assets, show clearly labeled placeholders with realistic dimensions and a specific description of what should be created. Never fabricate proof to fill the preview.
 - Implement interactions needed to evaluate the concept. Use keyboard-accessible controls and respect reduced-motion preferences. Clearly identify simulated actions in the accompanying notes; do not submit forms, make purchases, or imply a live integration.
 - Keep the concept switcher, preview controls, rationale, and implementation notes outside the visitor-facing section.
 
-For each concept, show its name and the following concise notes below its preview. Render the final UX copy inside the section rather than duplicating it as a separate report.
+**Supporting notes**
 
-**Concept name**
+Show the active concept's name and these concise notes below its preview. Keep final UX copy in the rendered section rather than duplicating it as a separate report.
+
 
 **Strategic idea**  
 Explain the communication angle, visitor need or hesitation it addresses, and why it could help the visitor take the next step.
