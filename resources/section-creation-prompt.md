@@ -47,7 +47,19 @@ I will provide a completed brief using [section-brief-template.md](./section-bri
 
 ## Your output
 
-For each of the 3 concepts provide:
+Create a **browser-viewable HTML preview containing all 3 concepts**. The rendered sections are the primary deliverable; concise written explanations support them. Create the working file rather than returning only HTML code in chat.
+
+**Preview presentation**
+
+- Use a clearly labeled concept switcher to compare the three directions in the same preview area.
+- Provide desktop and mobile preview controls that change the section's actual viewport width so responsive layouts can be evaluated. Do not simply shrink a desktop layout.
+- Render each concept with the actual proposed UX copy, realistic spacing, typography, imagery, and component states. Give it enough visual fidelity to judge the design.
+- Use the accessible design system's actual fonts, tokens, and components where available. Keep each concept's styles isolated from the preview controls and the other concepts.
+- Use existing assets where available. For missing assets, show clearly labeled placeholders with realistic dimensions and a specific description of what should be created. Never fabricate proof to fill the preview.
+- Implement interactions needed to evaluate the concept. Use keyboard-accessible controls and respect reduced-motion preferences. Clearly identify simulated actions in the accompanying notes; do not submit forms, make purchases, or imply a live integration.
+- Keep the concept switcher, preview controls, rationale, and implementation notes outside the visitor-facing section.
+
+For each concept, show its name and the following concise notes below its preview. Render the final UX copy inside the section rather than duplicating it as a separate report.
 
 **Concept name**
 
@@ -58,10 +70,10 @@ Explain the communication angle, visitor need or hesitation it addresses, and wh
 What the visitor sees first, second, third, etc.
 
 **Final UX copy**  
-Write the actual on-screen copy each concept needs: headline, supporting copy, labels, supported proof, CTA, and microcopy where useful. Keep it separate from design notes. Clearly mark missing factual content with specific placeholders, such as `[Verified customer testimonial needed]`.
+Render the actual on-screen copy each concept needs: headline, supporting copy, labels, supported proof, CTA, and microcopy where useful. Keep it separate from design notes. Clearly mark missing factual content with specific placeholders, such as `[Verified customer testimonial needed]`.
 
 **Visual composition**  
-Describe the section layout, hierarchy, imagery, components, desktop behavior, and mobile behavior.
+Demonstrate the layout, hierarchy, imagery, components, and desktop/mobile behavior in the preview. Add notes only for behavior or intent that is not apparent from the rendered section.
 
 **Assets needed**  
 Distinguish existing assets to use from proposed assets to create. Describe each required placeholder specifically enough to guide production; proposed visuals must not imply unverified results or proof.
@@ -70,6 +82,10 @@ Distinguish existing assets to use from proposed assets to create. Describe each
 Only if it improves the experience.
 
 After the concepts, briefly recommend the strongest option for the supplied brief and explain the tradeoff. List only unresolved assumptions or factual gaps that materially affect the recommendation or implementation.
+
+**Delivery and verification**
+
+Provide a link to the HTML file and the simplest way to open it, including any required local server command. Reuse the project's existing setup where practical and avoid unnecessary dependencies. Verify concept switching, desktop/mobile behavior, asset loading, and essential interactions in a browser when available. State any checks you could not perform or dependencies needed to view the preview.
 
 The objective is not to give me **three layouts for my copy**.
 
