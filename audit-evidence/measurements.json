@@ -1,0 +1,272 @@
+{
+  "date": "2026-10-02",
+  "method": "Chrome DevTools MCP, via configured Docker server and visible Chrome",
+  "reference_revision": "082421a",
+  "local_storefront_revision": "98f0965",
+  "static": {
+    "token_count": 55,
+    "unused_in_entire_html": [
+      "--color-border-strong",
+      "--space-3",
+      "--space-20",
+      "--radius-small",
+      "--shadow-header",
+      "--container-reading",
+      "--duration-header",
+      "--duration-reveal"
+    ],
+    "contrast": {
+      "--color-text-secondary on --color-background-primary": 3.469,
+      "--color-text-secondary on --color-background-secondary": 3.748,
+      "--color-brand-accent on --color-background-primary": 2.841,
+      "--color-brand-accent on --color-background-secondary": 3.069,
+      "--color-accent-text on --color-background-primary": 4.809,
+      "--color-accent-text on --color-background-secondary": 5.196,
+      "--color-border-default on --color-background-primary": 1.155,
+      "--color-border-default on --color-background-secondary": 1.248,
+      "--color-error on --color-background-primary": 4.971,
+      "--color-error on --color-background-secondary": 5.371,
+      "--color-success on --color-background-primary": 5.254,
+      "--color-success on --color-background-secondary": 5.677
+    },
+    "assets": [
+      "assets/amiri-arabic-400-normal.woff2",
+      "assets/cryotherapy.jpg",
+      "assets/diagnostics-hero.jpg",
+      "assets/drips-hero.jpg",
+      "assets/evercare-logo.png",
+      "assets/fraunces-latin-opsz-italic.woff2",
+      "assets/fraunces-latin-opsz-normal.woff2",
+      "assets/hero.jpg",
+      "assets/ibm-plex-sans-arabic-arabic-400-normal.woff2",
+      "assets/jost-latin-wght-normal.woff2",
+      "assets/legs-restless.webp",
+      "assets/therapy-hbot.jpg"
+    ],
+    "missing_assets": [],
+    "source_files": {
+      "*.tsx": 72,
+      "*.css": 1
+    },
+    "route_files_referencing_components": {
+      "Container": 8,
+      "Section": 0,
+      "DiscoverCard": 5,
+      "ButtonLink": 4,
+      "BookingDialog": 5,
+      "DetailSection": 5
+    }
+  },
+  "browser": {
+    "reference": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "cardColumns": 3,
+        "cardWidths": [
+          354.656,
+          354.672,
+          354.656
+        ],
+        "navigation": "flex",
+        "initialTabIndexes": [
+          0,
+          0,
+          0
+        ],
+        "brokenImages": [],
+        "fonts": "loaded"
+      },
+      {
+        "width": 1200,
+        "navigation": "flex"
+      },
+      {
+        "width": 1024,
+        "scrollWidth": 1024,
+        "cardColumns": 3,
+        "cardWidths": [
+          230.328,
+          230.328,
+          230.328
+        ],
+        "gutter": "40px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "cardColumns": 3,
+        "cardWidths": [
+          224,
+          224,
+          224
+        ],
+        "gutter": "24px",
+        "navigation": "none",
+        "mobileMenuTriggers": 0
+      },
+      {
+        "width": 640,
+        "cardColumns": 3,
+        "cardWidths": [
+          181.328,
+          181.328,
+          181.328
+        ],
+        "gutter": "24px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "cardColumns": 1,
+        "cardWidths": [
+          342
+        ]
+      }
+    ],
+    "deployment": {
+      "baseUrl": "https://evercare-hydrogen-revamp-5d77f67c3daddcc76145.o2.myshopify.dev",
+      "visitedPaths": [
+        "/",
+        "/en",
+        "/en/longevity-drips",
+        "/en/longevity-drips/elixir",
+        "/en/journal",
+        "/en/book",
+        "/en/about"
+      ],
+      "widthsUsed": [
+        1440,
+        1024,
+        768,
+        390
+      ],
+      "homepageArabic": {
+        "lang": "ar",
+        "dir": "rtl",
+        "bodyFont": "IBM Plex Sans Arabic"
+      },
+      "homepage768": {
+        "scrollWidth": 768,
+        "serviceGrid": [
+          332,
+          332
+        ],
+        "stepGrid": [
+          344,
+          344
+        ],
+        "headerButtons": [
+          "Open cart",
+          "Menu"
+        ]
+      },
+      "drips768": {
+        "grid": [
+          332,
+          332
+        ],
+        "cardRadius": "12px",
+        "wholeCardLinks": true
+      },
+      "about1024": {
+        "scrollWidth": 1024,
+        "inlineNavigation": "none",
+        "headerButtons": [
+          "Open cart",
+          "Menu"
+        ]
+      },
+      "elixir390": {
+        "scrollWidth": 390,
+        "selectorOptions": [
+          "Single session",
+          "Cure (3 sessions)"
+        ]
+      },
+      "journal390": {
+        "scrollWidth": 390,
+        "tabIndexes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ariaControls": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "tabpanelCount": 0
+      },
+      "book390": {
+        "scrollWidth": 390,
+        "formCount": 0,
+        "primaryAction": "mailto:cs@evercare.sa"
+      },
+      "footerColor": "oklch(0.185 0.008 55)"
+    },
+    "interactionChecks": {
+      "referenceTabs": {
+        "method": "ArrowRight keydown handler invoked in evaluate_script",
+        "selected": [
+          "false",
+          "true",
+          "false"
+        ],
+        "indexes": [
+          -1,
+          0,
+          -1
+        ],
+        "focus": "tab-longevity-button"
+      },
+      "referenceDialog": {
+        "initialFocus": "close-dialog",
+        "closeTargetAt390": [
+          27,
+          102
+        ],
+        "selectedCity": "Riyadh",
+        "feedbackAfterContinue": "Choose a city to continue to the next booking step.",
+        "focusAfterClose": "open-dialog",
+        "escapeClosed": true,
+        "focusAfterEscape": "open-dialog",
+        "fullTabCycling": "not verified; Shift+Tab yielded no focused page control"
+      },
+      "deployedCart": {
+        "openedWithTriggerFocused": true,
+        "afterRealTab": {
+          "modalOpen": true,
+          "focusInsideModal": false,
+          "focusedBackgroundLink": "/en/tawil-al-omr"
+        }
+      },
+      "deployedBooking": {
+        "initialFocus": "Close",
+        "focusInsideDialog": true,
+        "escapeClosed": true,
+        "restoredFocus": "Book my consultation"
+      },
+      "referenceLangAr": {
+        "bodyFont": "IBM Plex Sans Arabic",
+        "h2Font": "Amiri",
+        "h3Font": "Fraunces",
+        "capsFont": "Jost",
+        "capsTracking": "1.5px",
+        "runtimeChangeReverted": true
+      }
+    },
+    "notVerified": [
+      "screen-reader navigation",
+      "zoom 200% and 400%",
+      "full keyboard cycles",
+      "320px and landscape",
+      "all translated content",
+      "booking submission and retry",
+      "network failures",
+      "full production-design parity"
+    ]
+  }
+}
