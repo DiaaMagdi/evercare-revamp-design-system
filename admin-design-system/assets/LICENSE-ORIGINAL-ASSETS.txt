@@ -1,0 +1,9 @@
+CC0 1.0 Universal dedication — original Admin Outline assets
+
+To the extent possible under law, the creator of the original Admin Outline icons, the empty-state/error-state/permission-denied illustrations, the generic dashboard utility favicon and their metadata created for this project waives copyright and related or neighboring rights in those original works under CC0 1.0 Universal.
+
+SPDX-License-Identifier: CC0-1.0
+Canonical legal instrument: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+No attribution is required for these original assets. They are supplied without warranty.
+
+This dedication DOES NOT cover the supplied Evercare logos, third-party trademarks, source newsletter images, source social-platform icons, or fonts. The Evercare marks were supplied in newsletter-system/assets/icons and remain proprietary brand artwork. No redistribution license for those marks or for TheSansArabic font binaries was supplied. Trademark rights are not waived or licensed by CC0. This notice does not claim to grant rights held by third parties.

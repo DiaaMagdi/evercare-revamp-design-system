@@ -1,0 +1,41 @@
+name: Validate design system
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify generated sources
+        run: python3 tools/build.py --check
+      - name: Validate tokens, contracts, assets and repository structure
+        run: python3 tools/validate.py
+      - name: Check JavaScript syntax
+        run: |
+          for file in scripts/*.js tools/*.js; do
+            node --check "$file"
+          done
+      - name: Verify portability and safe vendor updates
+        run: python3 -m unittest discover -s tests -v
+      - name: Package complete versioned handoff
+        run: python3 tools/package.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evercare-design-system
+          path: |
+            dist/*.zip
+            dist/*.sha256
+          if-no-files-found: error

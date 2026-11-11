@@ -1,0 +1,3 @@
+/* Stable consumer entry point. Relative imports work at any repository prefix. */
+@import url('../tokens/design-tokens.css');
+@import url('./system.css');

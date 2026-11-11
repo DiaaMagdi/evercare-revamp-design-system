@@ -1,0 +1,72 @@
+{
+  "name": "evercare-admin-design-system",
+  "version": "1.1.0",
+  "released": "2026-10-11",
+  "schemaVersion": 1,
+  "entrypoints": {
+    "reference": "index.html",
+    "agentInstructions": "AGENTS.md",
+    "stylesheet": "styles/evercare.css",
+    "tokens": "tokens/design-tokens.json",
+    "componentRegistry": "components/component-registry.json",
+    "assetRegistry": "assets/asset-manifest.json",
+    "starter": "starter/index.html"
+  },
+  "sourceOfTruth": {
+    "tokens": "tokens/design-tokens.json",
+    "componentContracts": "tools/build_catalog.py",
+    "componentStyles": "styles/system.css",
+    "componentMarkup": "scripts/demos.js",
+    "behavior": [
+      "scripts/core.js",
+      "scripts/enhancements.js"
+    ],
+    "uxSpecifications": "docs/",
+    "iconArtwork": "assets/icons/<name>.svg",
+    "iconIndex": "assets/icons/names.json"
+  },
+  "runtime": {
+    "networkRequired": false,
+    "buildRequired": false,
+    "javascriptOrder": [
+      "scripts/version.js",
+      "scripts/icons.js",
+      "scripts/core.js",
+      "scripts/demos.js",
+      "scripts/enhancements.js"
+    ]
+  },
+  "provenance": {
+    "logos": {
+      "assets/logos/evercare-masthead.svg": "67babd69d16f6da4a1bad5d5959e6e789982ce19ded44bf28d43dd8486f04b81",
+      "assets/logos/evercare-footer.svg": "173e7b3b159a5baf8758cdeda4bc445c49ab8aa739c7b94fc2ffd1cbc59d3762"
+    }
+  },
+  "distribution": {
+    "directories": [
+      "tokens",
+      "styles",
+      "scripts",
+      "assets",
+      "components",
+      "examples",
+      "docs",
+      "tools",
+      "tests",
+      "starter",
+      ".github"
+    ],
+    "files": [
+      "index.html",
+      "README.md",
+      "AGENTS.md",
+      "CONTRIBUTING.md",
+      "CHANGELOG.md",
+      "LICENSE.md",
+      "design-system.json",
+      ".gitignore",
+      ".gitattributes",
+      ".editorconfig"
+    ]
+  }
+}

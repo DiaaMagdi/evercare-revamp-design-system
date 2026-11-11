@@ -1,0 +1,1454 @@
+{
+  "schemaVersion": "1.0",
+  "pathBase": ".",
+  "iconFamily": {
+    "name": "Admin Outline",
+    "grid": 24,
+    "strokeWidth": 1.75,
+    "cap": "round",
+    "join": "round",
+    "count": 59
+  },
+  "licenseNote": "No font binaries or remote assets are required. Supplied Evercare marks remain proprietary; original assets are CC0-1.0.",
+  "assets": [
+    {
+      "name": "dashboard",
+      "path": "assets/icons/dashboard.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "dashboard",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "home",
+      "path": "assets/icons/home.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "home",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "menu",
+      "path": "assets/icons/menu.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "menu",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "search",
+      "path": "assets/icons/search.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "search",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "filter",
+      "path": "assets/icons/filter.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "filter",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "sort",
+      "path": "assets/icons/sort.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "sort",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "add",
+      "path": "assets/icons/add.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "add",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "edit",
+      "path": "assets/icons/edit.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "edit",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "delete",
+      "path": "assets/icons/delete.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "delete",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "save",
+      "path": "assets/icons/save.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "save",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "download",
+      "path": "assets/icons/download.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "download",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "upload",
+      "path": "assets/icons/upload.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "upload",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "export",
+      "path": "assets/icons/export.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "export",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "import",
+      "path": "assets/icons/import.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "import",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "settings",
+      "path": "assets/icons/settings.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "settings",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "users",
+      "path": "assets/icons/users.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "users",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "profile",
+      "path": "assets/icons/profile.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "profile",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "permissions",
+      "path": "assets/icons/permissions.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "permissions",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "notifications",
+      "path": "assets/icons/notifications.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "notifications",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "calendar",
+      "path": "assets/icons/calendar.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "calendar",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "time",
+      "path": "assets/icons/time.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "time",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "charts",
+      "path": "assets/icons/charts.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "charts",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "reports",
+      "path": "assets/icons/reports.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "reports",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "tables",
+      "path": "assets/icons/tables.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "tables",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "refresh",
+      "path": "assets/icons/refresh.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "refresh",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "check",
+      "path": "assets/icons/check.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "check",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "close",
+      "path": "assets/icons/close.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "close",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "warning",
+      "path": "assets/icons/warning.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "warning",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "error",
+      "path": "assets/icons/error.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "error",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "information",
+      "path": "assets/icons/information.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "information",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "success",
+      "path": "assets/icons/success.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "success",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "view",
+      "path": "assets/icons/view.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "view",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "hide",
+      "path": "assets/icons/hide.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "hide",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "chevron-left",
+      "path": "assets/icons/chevron-left.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "chevron-left",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "chevron-right",
+      "path": "assets/icons/chevron-right.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "chevron-right",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "chevron-down",
+      "path": "assets/icons/chevron-down.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "chevron-down",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "chevron-up",
+      "path": "assets/icons/chevron-up.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "chevron-up",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "arrow-left",
+      "path": "assets/icons/arrow-left.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "arrow-left",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "arrow-right",
+      "path": "assets/icons/arrow-right.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "arrow-right",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "arrow-up",
+      "path": "assets/icons/arrow-up.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "arrow-up",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "arrow-down",
+      "path": "assets/icons/arrow-down.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "arrow-down",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "pagination",
+      "path": "assets/icons/pagination.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "pagination",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "more",
+      "path": "assets/icons/more.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "more",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "external-link",
+      "path": "assets/icons/external-link.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "external-link",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "copy",
+      "path": "assets/icons/copy.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "copy",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "logout",
+      "path": "assets/icons/logout.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "logout",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "chevrons-left",
+      "path": "assets/icons/chevrons-left.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "chevrons-left",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "chevrons-right",
+      "path": "assets/icons/chevrons-right.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "chevrons-right",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "mail",
+      "path": "assets/icons/mail.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "mail",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "file",
+      "path": "assets/icons/file.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "file",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "folder",
+      "path": "assets/icons/folder.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "folder",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "help",
+      "path": "assets/icons/help.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "help",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "globe",
+      "path": "assets/icons/globe.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "globe",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "moon",
+      "path": "assets/icons/moon.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "moon",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "sun",
+      "path": "assets/icons/sun.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "sun",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "lock",
+      "path": "assets/icons/lock.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "lock",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "columns",
+      "path": "assets/icons/columns.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "columns",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "activity",
+      "path": "assets/icons/activity.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "activity",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "command",
+      "path": "assets/icons/command.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24"
+      },
+      "usage": "UI pictogram; currentColor; label the control, hide decorative SVG from assistive technology",
+      "variations": [
+        "20px compact",
+        "24px default",
+        "32px illustrative",
+        "currentColor"
+      ],
+      "source": "Original geometric artwork created for this project",
+      "license": "CC0-1.0",
+      "component": "command",
+      "rtl": "Mirror only semantic previous/next or logical navigation arrows; never charts, clocks, logos, text or physical-direction meaning."
+    },
+    {
+      "name": "Icon sprite.svg",
+      "path": "assets/icons/sprite.svg",
+      "type": "SVG symbol collection",
+      "dimensions": {
+        "symbolViewBox": "0 0 24 24",
+        "symbols": 59
+      },
+      "usage": "Reference #icon-NAME; inline symbols.html once per document for file:// support",
+      "variations": [
+        "Individual SVG files",
+        "External sprite",
+        "Inline symbols"
+      ],
+      "source": "Original project artwork",
+      "license": "CC0-1.0",
+      "component": "All icon controls"
+    },
+    {
+      "name": "Icon symbols.html",
+      "path": "assets/icons/symbols.html",
+      "type": "HTML SVG fragment",
+      "dimensions": {
+        "symbolViewBox": "0 0 24 24",
+        "symbols": 59
+      },
+      "usage": "Reference #icon-NAME; inline symbols.html once per document for file:// support",
+      "variations": [
+        "Individual SVG files",
+        "External sprite",
+        "Inline symbols"
+      ],
+      "source": "Original project artwork",
+      "license": "CC0-1.0",
+      "component": "All icon controls"
+    },
+    {
+      "name": "Evercare masthead",
+      "path": "assets/logos/evercare-masthead.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "viewBox": "0 0 1080 811.14",
+        "aspectRatio": 1.3314594274724463
+      },
+      "usage": "Unmodified supplied brand artwork; use on light surface; retain original proportions",
+      "variations": [
+        "masthead: blue and logo ink",
+        "footer: all-blue source artwork"
+      ],
+      "source": "newsletter-system/assets/icons/evercare-masthead.svg",
+      "license": "Supplied proprietary brand artwork; no redistribution license supplied",
+      "component": "Application shell / Brand",
+      "sha256": "67babd69d16f6da4a1bad5d5959e6e789982ce19ded44bf28d43dd8486f04b81"
+    },
+    {
+      "name": "Evercare footer",
+      "path": "assets/logos/evercare-footer.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "viewBox": "0 0 1080 811.14",
+        "aspectRatio": 1.3314594274724463
+      },
+      "usage": "Unmodified supplied brand artwork; use on light surface; retain original proportions",
+      "variations": [
+        "masthead: blue and logo ink",
+        "footer: all-blue source artwork"
+      ],
+      "source": "newsletter-system/assets/icons/evercare-footer.svg",
+      "license": "Supplied proprietary brand artwork; no redistribution license supplied",
+      "component": "Application shell / Brand",
+      "sha256": "173e7b3b159a5baf8758cdeda4bc445c49ab8aa739c7b94fc2ffd1cbc59d3762"
+    },
+    {
+      "name": "empty-state",
+      "path": "assets/illustrations/empty-state.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 280,
+        "height": 200,
+        "viewBox": "0 0 280 200"
+      },
+      "usage": "Add your first record or clear the active filters. Use empty alt when adjacent text duplicates meaning.",
+      "variations": [
+        "Natural size",
+        "Responsive max-width:100%"
+      ],
+      "source": "Original neutral project illustration; not official brand campaign artwork",
+      "license": "CC0-1.0",
+      "component": "empty-state"
+    },
+    {
+      "name": "error-state",
+      "path": "assets/illustrations/error-state.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 280,
+        "height": 200,
+        "viewBox": "0 0 280 200"
+      },
+      "usage": "A neutral document and warning symbol; provide the error and recovery action in adjacent text. Use empty alt when adjacent text duplicates meaning.",
+      "variations": [
+        "Natural size",
+        "Responsive max-width:100%"
+      ],
+      "source": "Original neutral project illustration; not official brand campaign artwork",
+      "license": "CC0-1.0",
+      "component": "error-state"
+    },
+    {
+      "name": "permission-denied",
+      "path": "assets/illustrations/permission-denied.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 280,
+        "height": 200,
+        "viewBox": "0 0 280 200"
+      },
+      "usage": "A shield and lock; explain the missing permission and next step in adjacent text. Use empty alt when adjacent text duplicates meaning.",
+      "variations": [
+        "Natural size",
+        "Responsive max-width:100%"
+      ],
+      "source": "Original neutral project illustration; not official brand campaign artwork",
+      "license": "CC0-1.0",
+      "component": "permission-denied"
+    },
+    {
+      "name": "Admin reference utility mark",
+      "path": "assets/images/favicon.svg",
+      "type": "image/svg+xml",
+      "dimensions": {
+        "width": 32,
+        "height": 32,
+        "viewBox": "0 0 32 32"
+      },
+      "usage": "Browser favicon for the reference site only; NOT an official Evercare logo",
+      "variations": [
+        "Scalable SVG"
+      ],
+      "source": "Original geometric utility mark",
+      "license": "CC0-1.0",
+      "component": "Reference website"
+    },
+    {
+      "name": "Icon name index",
+      "path": "assets/icons/names.json",
+      "type": "application/json",
+      "dimensions": null,
+      "usage": "Searchable icon gallery index",
+      "variations": [
+        "JSON list"
+      ],
+      "source": "Original project metadata",
+      "license": "CC0-1.0",
+      "component": "Icon gallery"
+    },
+    {
+      "name": "Font policy",
+      "path": "assets/fonts/README.md",
+      "type": "text/markdown",
+      "dimensions": null,
+      "usage": "Local font fallback and licensing guidance",
+      "variations": [],
+      "source": "Created for this project",
+      "license": "Project documentation; original assets CC0-1.0",
+      "component": "Developer documentation"
+    },
+    {
+      "name": "Asset usage",
+      "path": "assets/README.md",
+      "type": "text/markdown",
+      "dimensions": null,
+      "usage": "Packaging and accessible usage instructions",
+      "variations": [],
+      "source": "Created for this project",
+      "license": "Project documentation; original assets CC0-1.0",
+      "component": "Developer documentation"
+    },
+    {
+      "name": "Original artwork dedication",
+      "path": "assets/LICENSE-ORIGINAL-ASSETS.txt",
+      "type": "text/plain",
+      "dimensions": null,
+      "usage": "CC0 notice for original icons and illustrations only",
+      "variations": [],
+      "source": "Created for this project",
+      "license": "Project documentation; original assets CC0-1.0",
+      "component": "Developer documentation"
+    },
+    {
+      "name": "Asset registry",
+      "path": "assets/asset-manifest.json",
+      "type": "application/json",
+      "dimensions": null,
+      "usage": "Machine-readable inventory of every packaged asset",
+      "variations": [],
+      "source": "Created for this project",
+      "license": "Project metadata",
+      "component": "Asset gallery"
+    }
+  ]
+}

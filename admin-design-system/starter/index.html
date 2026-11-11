@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Evercare · Consumer starter</title>
+  <link rel="icon" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../styles/evercare.css">
+  <style>
+    main{max-width:var(--form-max);margin:var(--space-8) auto;padding:var(--space-4)}
+    header{margin-bottom:var(--space-6)}
+  </style>
+</head>
+<body data-base="../">
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main" tabindex="-1">
+    <header>
+      <p class="eyebrow">Reusable consumer starter</p>
+      <h1>Create an appointment</h1>
+      <p class="muted">Shared CSS, tokens, assets and behavior are imported directly. This form uses fictional local data.</p>
+      <p class="small">Loaded system: <strong id="release"></strong> · <a href="../index.html">Open reference</a></p>
+    </header>
+    <section class="panel" aria-label="Appointment form" id="form-root"></section>
+  </main>
+  <script src="../scripts/version.js"></script>
+  <script src="../scripts/icons.js"></script>
+  <script src="../scripts/core.js"></script>
+  <script src="../scripts/demos.js"></script>
+  <script src="../scripts/enhancements.js"></script>
+  <script>
+    document.getElementById('release').textContent = DS_RELEASE.version;
+    const root = document.getElementById('form-root');
+    root.innerHTML = DS.form();
+    DS.init(root);
+  </script>
+</body>
+</html>

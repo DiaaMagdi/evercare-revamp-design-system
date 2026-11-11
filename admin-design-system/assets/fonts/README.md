@@ -1,0 +1,9 @@
+# Font availability and distribution
+
+No font binaries are redistributed. The source newsletter loads TheSansArabic Light (300), SemiLight (350), SemiBold (600), Bold (700), ExtraBold (800) and Black (900) from Shopify CDN URLs. Its written guidance also mentions weight 200, but `newsletter-system/index.html` declares no 200 face. The font URLs and files being publicly reachable are not evidence of a license allowing redistribution, web embedding, app embedding, conversion or sublicensing.
+
+The reference works fully offline using locally installed system fonts. Use the centralized family tokens; the English UI stack should resolve through `system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif`; Arabic should resolve through `Tahoma, Arial, sans-serif`. No download is required and operating-system font files are not included. Exact glyph metrics vary across platforms; wrap labels and avoid fixed-height text containers. Test Arabic marks, mixed Latin/Arabic numbers and 200% text scaling with the deployed fonts.
+
+TheSansArabic remains the observed brand typography, not a bundled dependency. When the brand owner supplies the appropriate license and approved webfont files, place those files here and declare the licensed weights with `font-display:swap`; update both the registry and font tokens. Do not silently synthesize unavailable 350 or 900 weights. Do not hotlink the supplied Shopify OTF URLs or convert OTF to WOFF2 unless the license permits it. Check embedding domains, environments, usage scope and attribution in the actual license. Until then, system fallbacks are the intentional implementation standard, not a failed network fallback.
+
+Inter appears in the newsletter reference site's Latin CSS, but there is no local or remote Inter face declared in that HTML. It is not evidence of a required or bundled brand font. No Inter files are included here.

@@ -1,0 +1,2081 @@
+{
+  "viewport": {
+    "testedAt": "2026-10-11T01:23:26.095Z",
+    "checks": 108,
+    "failures": [],
+    "results": [
+      {
+        "url": "#overview",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#foundations",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#components",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#patterns",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#assets",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#guidelines",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/dashboard.html",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/records.html",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/record-details.html",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/create-edit.html",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/settings.html",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/users.html",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/states.html",
+        "width": 320,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#overview",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#foundations",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#components",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#patterns",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#assets",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#guidelines",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/dashboard.html",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/records.html",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/record-details.html",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/create-edit.html",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/settings.html",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/users.html",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/states.html",
+        "width": 375,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#overview",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#foundations",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#components",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#patterns",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#assets",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#guidelines",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/dashboard.html",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/records.html",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/record-details.html",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/create-edit.html",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/settings.html",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/users.html",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/states.html",
+        "width": 768,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#overview",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#foundations",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#components",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#patterns",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#assets",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#guidelines",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/dashboard.html",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/records.html",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/record-details.html",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/create-edit.html",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/settings.html",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/users.html",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/states.html",
+        "width": 1024,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#overview",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#foundations",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#components",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#patterns",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#assets",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#guidelines",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/dashboard.html",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/records.html",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/record-details.html",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/create-edit.html",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/settings.html",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/users.html",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/states.html",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#overview",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#foundations",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#components",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#patterns",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#assets",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#guidelines",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/dashboard.html",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/records.html",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/record-details.html",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/create-edit.html",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/settings.html",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/users.html",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/states.html",
+        "width": 1440,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#overview",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#foundations",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#components",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#patterns",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#assets",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#guidelines",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/dashboard.html",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/records.html",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/record-details.html",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/create-edit.html",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/settings.html",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/users.html",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/states.html",
+        "width": 1920,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#overview",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#foundations",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#components",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#patterns",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#assets",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#guidelines",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/dashboard.html",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/records.html",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/record-details.html",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/create-edit.html",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/settings.html",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/users.html",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/states.html",
+        "width": 375,
+        "dir": "rtl",
+        "theme": "dark",
+        "scale": 1,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#overview",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 2,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "#components",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 2,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/records.html",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 2,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      },
+      {
+        "url": "examples/admin-page-examples/create-edit.html",
+        "width": 1280,
+        "dir": "ltr",
+        "theme": "light",
+        "scale": 2,
+        "overflow": false,
+        "offenders": [],
+        "missingImages": [],
+        "missingIcons": [],
+        "duplicates": [],
+        "unlabeled": []
+      }
+    ]
+  },
+  "standalone": {
+    "checks": 62,
+    "failures": [],
+    "results": [
+      {
+        "id": "buttons",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "button-group",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "icon-buttons",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "text-input",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "textarea",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "search",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "select",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "combobox",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "multi-select",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "checkbox",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "radio",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "switch",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "date-time",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "file-upload",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "slider",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "cards",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "badges",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "chips",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "avatars",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "tooltip",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "popover",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "accordion",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "divider",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "progress",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "spinner",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "skeleton",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "dialog",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "drawer",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "toast",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "alerts",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "notifications",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "empty-state",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "error-state",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "confirmation",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "steps",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "command",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "sidebar",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "collapsed-sidebar",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "topbar",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "breadcrumbs",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "tabs",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "segmented",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "mobile-navigation",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "profile-menu",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "action-menu",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "context-menu",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "pagination",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "data-table",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "advanced-filters",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "inline-editing",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "table-states",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "kpi",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "charts",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "widgets",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "activity",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "timeline",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "audit",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "formatting",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "import-export",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "validation",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "field-states",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      },
+      {
+        "id": "permission",
+        "rendered": true,
+        "overflow": false,
+        "duplicates": [],
+        "missingImages": []
+      }
+    ]
+  },
+  "interactions": {
+    "checks": 42,
+    "failures": [],
+    "results": [
+      {
+        "name": "Component search narrows catalogue",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Component search clears",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Category filter works",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Tab ArrowRight activates next panel",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Tab End selects final panel",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Action menu opens and focuses first item",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Menu End focuses last item",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Menu Escape restores trigger focus",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Native modal opens",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Modal removed after close",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Wizard review shows entered value",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Wizard back preserves input",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Wizard reaches success step",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Invalid submission identifies two required inputs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Invalid submission focuses first error",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Valid submission enters busy state",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Submission resolves with honest local success",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Slider output updates",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Toast is a polite live status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Toast dismiss removes message",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Error retry resolves to recovery",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Table initially renders five records",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Search filters by name",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "No-match state exposes clear filters",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Clear filters restores records",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Sort updates aria-sort",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Pagination changes page",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Row selection persists across pages",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Bulk action clears selection and announces result",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Advanced filters expand",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Advanced filtering combines criteria",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Column visibility changes supplementary cells",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Row expansion exposes details",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Row expansion closes",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Inline editing opens labeled select",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Inline edit saves and restores edit focus",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Export includes entire filtered set",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "All 59 icons rendered",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Icon search narrows gallery",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Theme switch enables dark tokens",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Direction switch enables RTL",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "Command search finds matching components",
+        "pass": true,
+        "detail": ""
+      }
+    ]
+  },
+  "manualKeyboard": {
+    "mobileDialogBackwardWrap": true,
+    "mobileDialogForwardWrap": true,
+    "escapeCloses": true,
+    "focusReturnsToTrigger": true
+  },
+  "offline": {
+    "protocol": "file:",
+    "componentSearch": true,
+    "iconsRendered": 59,
+    "httpRuntimeRequests": 0
+  }
+}
