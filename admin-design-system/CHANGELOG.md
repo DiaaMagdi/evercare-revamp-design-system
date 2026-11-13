@@ -6,6 +6,7 @@ Release identifiers use semantic versioning. Tags are immutable once published. 
 
 ### Added
 
+- Prepared a private npm runtime package manifest and consumption guide for versioned app installs; publication remains a separate action.
 - Repository-root AGENTS.md, consumption and release policy, contribution guide, Git attributes/ignores, licensing scope and GitHub validation workflow.
 - Canonical design-system.json release metadata, generated UI version, stable styles/evercare.css entry point and a complete consumer starter.
 - Whole-system vendor installation, integrity lock, checked updates and verification without individual asset downloads.

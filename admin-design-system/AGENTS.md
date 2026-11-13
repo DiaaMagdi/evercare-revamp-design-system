@@ -60,4 +60,6 @@ Check JavaScript syntax with Node when available. For UI changes, serve the repo
 
 `design-system.json.version` is the only authoritative release version. Use semantic `MAJOR.MINOR.PATCH` and Git tag `vMAJOR.MINOR.PATCH`; never move a released tag. Public contracts include token names/meanings, entrypoint paths, reusable classes/markup, JS usage, assets and UX behavior. Breaking changes need a major release and migration guidance. See `docs/versioning.md` for examples, deprecation and release steps.
 
+The optional private npm package contains runtime files for apps, not the full reference and specifications. Read `docs/npm-package.md` before using or publishing it. Its version is synchronized from `design-system.json` by `tools/build_version.py`; do not edit that version independently.
+
 The directory is ready to become its own repository; the containing workspace is not required. GitHub publication is a separate action and is not implied by local preparation. Preserve the licensing scope in `LICENSE.md`; source availability does not turn proprietary Evercare artwork into public-domain assets.

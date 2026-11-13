@@ -63,6 +63,7 @@
       "CONTRIBUTING.md",
       "CHANGELOG.md",
       "LICENSE.md",
+      "package.json",
       "design-system.json",
       ".gitignore",
       ".gitattributes",

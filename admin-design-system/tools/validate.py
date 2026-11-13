@@ -36,13 +36,21 @@ for c in registry:
 manifest=json.loads((root/'assets/asset-manifest.json').read_text())
 for asset in manifest['assets']:check((root/asset['path']).exists(),f'Missing asset {asset["path"]}')
 assetpaths={a['path'] for a in manifest['assets']}
-actual={str(p.relative_to(root)) for p in (root/'assets').rglob('*') if p.is_file()}
+actual={str(p.relative_to(root)) for p in (root/'assets').rglob('*') if p.is_file() and p.name!='.DS_Store'}
 check(actual==assetpaths,f'Asset manifest mismatch: {actual.symmetric_difference(assetpaths)}')
 for f in (root/'assets').rglob('*.svg'):
  try:ET.parse(f)
  except ET.ParseError as e:errors.append(f'Invalid SVG {f}: {e}')
 release=json.loads((root/'design-system.json').read_text())
 check(bool(re.fullmatch(r'(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)',release['version'])),'Release version must be MAJOR.MINOR.PATCH')
+package=json.loads((root/'package.json').read_text())
+check(package['version']==release['version'],'npm package version differs from design-system.json')
+check(package['name']=='@diaamagdi/evercare-admin-design-system','Unexpected npm package name')
+check(package['publishConfig']['registry']=='https://npm.pkg.github.com','npm package registry must be GitHub Packages')
+for export in ('./styles.css','./tokens.css','./tokens.json','./design-system.json'):
+ check((root/package['exports'][export]).is_file(),f'Missing npm export {export}')
+for directory in ('styles/','tokens/','scripts/','assets/'):
+ check(directory in package['files'],f'Missing npm runtime directory {directory}')
 for path,expected in release['provenance']['logos'].items():
  check(hashlib.sha256((root/path).read_bytes()).hexdigest()==expected,f'Logo provenance mismatch: {path}')
 for key,path in release['entrypoints'].items():
@@ -50,7 +58,7 @@ for key,path in release['entrypoints'].items():
 for path in release['runtime']['javascriptOrder']:
  check((root/path).is_file(),f'Missing runtime dependency {path}')
 check('"version":"'+release['version']+'"' in (root/'scripts/version.js').read_text(),'Generated browser version is stale')
-for name in ['AGENTS.md','CONTRIBUTING.md','CHANGELOG.md','LICENSE.md','.gitignore','.github/workflows/validate.yml','docs/consuming.md','docs/versioning.md','docs/distribution.md']:
+for name in ['AGENTS.md','CONTRIBUTING.md','CHANGELOG.md','LICENSE.md','package.json','.gitignore','.github/workflows/validate.yml','docs/consuming.md','docs/versioning.md','docs/distribution.md']:
  check((root/name).is_file(),f'Missing repository handoff file: {name}')
 class Links(HTMLParser):
  def __init__(self,path):super().__init__();self.path=path

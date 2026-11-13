@@ -1,0 +1,29 @@
+{
+  "name": "@diaamagdi/evercare-admin-design-system",
+  "version": "1.1.0",
+  "description": "Evercare admin design system browser runtime, tokens, and assets",
+  "license": "UNLICENSED",
+  "repository": "https://github.com/DiaaMagdi/evercare-revamp-design-system.git",
+  "style": "./styles/evercare.css",
+  "exports": {
+    "./styles.css": "./styles/evercare.css",
+    "./tokens.css": "./tokens/design-tokens.css",
+    "./tokens.json": "./tokens/design-tokens.json",
+    "./scripts/*": "./scripts/*",
+    "./assets/*": "./assets/*",
+    "./design-system.json": "./design-system.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "styles/",
+    "tokens/",
+    "scripts/",
+    "assets/",
+    "design-system.json",
+    "LICENSE.md"
+  ],
+  "sideEffects": true,
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

@@ -1,6 +1,6 @@
 # Versioning and release contract
 
-`design-system.json.version` is the canonical release version. Browser metadata, ZIP names, archive manifests and consumer locks derive from it. Do not keep a second independent VERSION file or hand-edit a displayed version. Current prepared release: **1.1.0**, with proposed tag **v1.1.0**; no GitHub tag/release is claimed to exist.
+`design-system.json.version` is the canonical release version. Browser metadata, npm package metadata, ZIP names, archive manifests and consumer locks derive from it. Do not keep a second independent VERSION file or hand-edit a displayed version. Current prepared release: **1.1.0**, with proposed tag **v1.1.0**; no GitHub tag/release is claimed to exist.
 
 ## Semantic version policy
 

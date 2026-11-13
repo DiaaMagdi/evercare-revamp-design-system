@@ -1,4 +1,4 @@
-"""Generate the browser release identifier from canonical repository metadata."""
+"""Generate release identifiers from canonical repository metadata."""
 import json
 from repository import ROOT, metadata
 release = metadata()
@@ -8,3 +8,9 @@ release = metadata()
         'name':release['name'], 'version':release['version'], 'released':release['released']
     }, separators=(',', ':')) + ');\n')
 print('Generated scripts/version.js')
+package_path = ROOT / 'package.json'
+if package_path.exists():
+    package = json.loads(package_path.read_text())
+    package['version'] = release['version']
+    package_path.write_text(json.dumps(package, indent=2) + '\n')
+    print('Synchronized package.json version')

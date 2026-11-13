@@ -2,7 +2,9 @@
 
 Use the entire repository, a pinned Git checkout, GitHub's **Code → Download ZIP**, or the complete versioned release archive. Each includes the reusable files and local assets; individual asset downloads are optional conveniences.
 
-The repository has no configured remote URL yet. This file deliberately does not invent a GitHub organization or claim an unpublished release exists.
+This directory currently lives inside the private `DiaaMagdi/evercare-revamp-design-system` repository. Its own release tag, ZIP attachment, and npm package publication are separate actions; this file does not claim any of them already exists.
+
+For apps that use npm, the [private runtime package guide](npm-package.md) describes the prepared package manifest, contents, install path, and access requirements. The npm package is smaller than the complete repository/ZIP.
 
 ## Create a shareable release locally
 

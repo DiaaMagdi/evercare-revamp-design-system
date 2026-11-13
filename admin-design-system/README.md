@@ -4,6 +4,8 @@ A portable, offline-first source of truth for Evercare frontend engineers and AI
 
 **Start here:** [AGENTS.md](AGENTS.md) · [Consume in another project](docs/consuming.md) · [Versioning](docs/versioning.md) · [Changelog](CHANGELOG.md)
 
+A private npm runtime package is also [configured for app installs](docs/npm-package.md). Check GitHub Packages for published versions. Agents should still read this complete repository; the npm package is for apps that need versioned runtime files.
+
 ## Open the reference
 
 Open `index.html` directly. No build, package installation, CDN or remote fonts are required. Alternatively, from **this repository root**, regardless of its folder name:
@@ -35,6 +37,7 @@ Consumer-specific overrides live outside the vendor tree and load after shared C
 |---|---|
 | `AGENTS.md` | Consumption rules, invariants, sources of truth and verification instructions |
 | `design-system.json` | Canonical version, entry points, runtime order, provenance and distribution allowlist |
+| `package.json` | Private npm runtime package metadata; its version is generated from `design-system.json` |
 | `tokens/design-tokens.json` | Authoritative primitive/semantic/layout/type/theme/density tokens |
 | `tokens/design-tokens.css` | Generated token CSS |
 | `styles/evercare.css`, `styles/system.css` | Stable CSS entry point and shared component styling |
