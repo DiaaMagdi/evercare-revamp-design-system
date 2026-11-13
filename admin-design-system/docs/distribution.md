@@ -4,6 +4,8 @@ Use the entire repository, a pinned Git checkout, GitHub's **Code → Download Z
 
 This directory currently lives inside the private `DiaaMagdi/evercare-revamp-design-system` repository. Its own release tag, ZIP attachment, and npm package publication are separate actions; this file does not claim any of them already exists.
 
+The containing repository publishes the private npm runtime package from tags named `admin-vVERSION`, using `.github/workflows/publish-admin-design-system.yml` at the containing repository root. A standalone repository may use its own `vVERSION` tags for complete release ZIPs, as described in [versioning.md](versioning.md).
+
 For apps that use npm, the [private runtime package guide](npm-package.md) describes the prepared package manifest, contents, install path, and access requirements. The npm package is smaller than the complete repository/ZIP.
 
 ## Create a shareable release locally

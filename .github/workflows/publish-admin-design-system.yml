@@ -1,0 +1,44 @@
+name: Publish private admin design system package
+
+on:
+  push:
+    tags:
+      - 'admin-v*'
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: admin-design-system
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@diaamagdi'
+      - name: Verify release tag and generated files
+        run: |
+          version=$(python3 -c 'import json; print(json.load(open("design-system.json"))["version"])')
+          test "$GITHUB_REF_NAME" = "admin-v$version"
+          python3 tools/build.py --check
+      - name: Validate design system and package contents
+        run: |
+          python3 tools/validate.py
+          python3 -m unittest discover -s tests -v
+          npm pack --dry-run --silent
+      - name: Publish private version
+        run: npm publish --access=restricted --registry=https://npm.pkg.github.com
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
