@@ -1,0 +1,37 @@
+name: Verify private admin design system install
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/verify-admin-design-system.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@diaamagdi'
+      - name: Install published package into an empty app
+        run: |
+          mkdir -p /tmp/evercare-consumer
+          npm install --prefix /tmp/evercare-consumer --save-exact @diaamagdi/evercare-admin-design-system@1.1.0 --registry=https://npm.pkg.github.com --ignore-scripts --no-audit --no-fund
+          package=/tmp/evercare-consumer/node_modules/@diaamagdi/evercare-admin-design-system
+          test -f "$package/styles/evercare.css"
+          test -f "$package/tokens/design-tokens.css"
+          test -f "$package/scripts/core.js"
+          test -f "$package/assets/logos/evercare-masthead.svg"
+          test -f "$package/assets/logos/evercare-footer.svg"
+          node -e 'const p=require("/tmp/evercare-consumer/node_modules/@diaamagdi/evercare-admin-design-system/package.json"); if(p.version!=="1.1.0") process.exit(1)'
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
