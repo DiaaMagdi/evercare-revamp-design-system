@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "description": "Evercare website styles, interactions, section patterns and agent guide",
   "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DiaaMagdi/evercare-revamp-design-system.git",
+    "directory": "website-design-system"
+  },
   "publishConfig": {"registry": "https://npm.pkg.github.com", "access": "restricted"},
   "style": "./styles/evercare.css",
   "exports": {

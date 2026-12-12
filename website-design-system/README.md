@@ -10,7 +10,19 @@ For local use, run `npm pack` in the website source directory. Install the resul
 npm install --save-exact /path/to/diaamagdi-evercare-website-design-system-0.1.0.tgz
 ```
 
-After a private release, add `@diaamagdi:registry=https://npm.pkg.github.com` to the app's .npmrc. Use an account with package read access. Keep credentials outside Git. Install with `npm install --save-exact @diaamagdi/evercare-website-design-system@0.1.0`. Commit the app lockfile.
+To install a private release, add this line to the app's `.npmrc`:
+
+```ini
+@diaamagdi:registry=https://npm.pkg.github.com
+```
+
+On a developer machine, sign in with `npm login --scope=@diaamagdi --registry=https://npm.pkg.github.com --auth-type=legacy`. Use your GitHub username and a classic personal access token with `read:packages` as the password. Keep credentials outside Git. In an authorized GitHub Actions workflow, use its `GITHUB_TOKEN` with `packages: read`.
+
+```sh
+npm install --save-exact @diaamagdi/evercare-website-design-system@0.1.0
+```
+
+Commit the app lockfile.
 
 ## Use in an app
 
@@ -41,3 +53,5 @@ Import `tokens.json` for tooling or `tokens.css` for variables alone. The full s
 Use Node 22 and npm. Run `npm run build` after token edits. Run `npm run check` for a local archive install check. Use `npm pack` for the handoff file. Source tools stay in the source repository.
 
 Use [package.json](package.json) for the version. Update the [change log](CHANGELOG.md) and install examples together. Use a patch for compatible corrections, a minor release for additions and a major release for breaking changes. Document replacements for changed exports, selectors, token meanings and interaction behavior. Pin each upgrade and review the affected page before rollout.
+
+Push a tag matching the version in `package.json`, such as `website-v0.1.0`. The source repository's **Publish private website design system package** workflow checks the tagged files, publishes them to GitHub Packages and verifies a fresh registry install.

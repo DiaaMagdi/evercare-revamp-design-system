@@ -1,0 +1,74 @@
+name: Publish private website design system package
+
+on:
+  push:
+    tags:
+      - 'website-v*'
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      packages: write
+    defaults:
+      run:
+        working-directory: website-design-system
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          registry-url: https://npm.pkg.github.com
+          scope: '@diaamagdi'
+      - name: Check release tag and package
+        run: |
+          version=$(node -p 'require("./package.json").version')
+          test "$GITHUB_REF_NAME" = "website-v$version"
+          npm run check
+      - name: Publish private version
+        run: npm publish --access=restricted --registry=https://npm.pkg.github.com
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  verify-registry-install:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          registry-url: https://npm.pkg.github.com
+          scope: '@diaamagdi'
+      - name: Install the released version into an empty project
+        run: |
+          version=${GITHUB_REF_NAME#website-v}
+          consumer=$(mktemp -d)
+          cd "$consumer"
+          npm init --yes >/dev/null
+          npm install --save-exact --ignore-scripts --no-audit --no-fund "@diaamagdi/evercare-website-design-system@$version"
+          WEBSITE_PACKAGE_VERSION="$version" node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { createRequire } from 'node:module';
+          import { readFileSync } from 'node:fs';
+          import { init } from '@diaamagdi/evercare-website-design-system';
+
+          const require = createRequire(import.meta.url);
+          const name = '@diaamagdi/evercare-website-design-system';
+          assert.equal(require(name + '/package.json').version, process.env.WEBSITE_PACKAGE_VERSION);
+          assert.equal(typeof init, 'function');
+          assert.match(readFileSync(require.resolve(name + '/styles.css'), 'utf8'), /components\.css/);
+          assert.ok(readFileSync(require.resolve(name + '/assets/evercare-logo.png')).length);
+          JS
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

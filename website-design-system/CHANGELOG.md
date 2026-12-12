@@ -1,6 +1,6 @@
 # Changes
 
-## 0.1.0 · Local preview · 12 December 2026
+## 0.1.0 · 12 December 2026
 
 - Added scoped website CSS, token exports, tabs and native dialog controls.
 - Included the guide, usage rules, agent instructions, asset notices and an Arabic service page.
