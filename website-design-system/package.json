@@ -1,0 +1,31 @@
+{
+  "name": "@diaamagdi/evercare-website-design-system",
+  "version": "0.1.0",
+  "description": "Evercare website styles, interactions, section patterns and agent guide",
+  "license": "UNLICENSED",
+  "publishConfig": {"registry": "https://npm.pkg.github.com", "access": "restricted"},
+  "style": "./styles/evercare.css",
+  "exports": {
+    ".": "./scripts/interactions.js",
+    "./styles.css": "./styles/evercare.css",
+    "./tokens.css": "./tokens/tokens.css",
+    "./tokens.json": "./tokens/tokens.json",
+    "./assets/*": "./assets/*",
+    "./design-system.json": "./design-system.json",
+    "./package.json": "./package.json",
+    "./AGENTS.md": "./AGENTS.md",
+    "./docs/*": "./docs/*",
+    "./design-system.html": "./design-system.html",
+    "./examples/*": "./examples/*"
+  },
+  "files": [
+    "AGENTS.md", "CHANGELOG.md", "design-system.json", "design-system.html",
+    "assets", "licenses", "tokens", "styles", "scripts", "docs", "examples",
+    "resources/section-brief-template.md", "resources/section-creation-prompt.md"
+  ],
+  "scripts": {
+    "build": "node tools/tokens.mjs",
+    "check": "node tools/tokens.mjs --check && node tools/verify-package.mjs",
+    "prepack": "node tools/tokens.mjs --check"
+  }
+}

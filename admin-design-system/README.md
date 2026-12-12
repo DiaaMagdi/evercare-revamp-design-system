@@ -61,7 +61,6 @@ python3 tools/build.py
 python3 tools/build.py --check
 python3 tools/validate.py
 python3 -m unittest discover -s tests -v
-python3 tools/package.py
 ```
 
 Edit canonical sources listed in AGENTS.md, not generated files alone. Build checking regenerates into a temporary renamed checkout and fails on drift without altering the original. Tests cover isolated repositories, packaging exclusions, pinned copies, protected updates and conflicts. Browser-check instructions in [consuming.md](docs/consuming.md) cover the reference and examples at root or nested URL prefixes. The [completeness audit](docs/completeness-audit.md) records original UI coverage; [repository portability audit](docs/repository-portability-audit.md) records this release's repository verification.
@@ -70,7 +69,7 @@ Edit canonical sources listed in AGENTS.md, not generated files alone. Build che
 
 **This directory is the repository root.** It has no runtime or tooling dependency on its parent workspace. Copy/extract it including dotfiles, then initialize/connect Git as appropriate. No repository or release has been published by preparing these files.
 
-`python3 tools/package.py` creates `dist/evercare-admin-design-system-1.1.0.zip` plus a SHA-256 checksum. The ZIP includes the complete allowlisted repository, including AGENTS.md and GitHub workflow, with a hash manifest and verified CRC. Git metadata, local environment files, caches and previous ZIPs are excluded. Generated archives stay out of commits; share them as release/CI artifacts. GitHub's normal source ZIP is also immediately usable because runtime/generated files are committed.
+For an on-demand ZIP, `python3 tools/package.py` creates `dist/evercare-admin-design-system-1.1.0.zip` plus a SHA-256 checksum. The ZIP includes the complete allowlisted repository, including AGENTS.md and GitHub workflow, with a hash manifest and verified CRC. Git metadata, local environment files, caches and previous ZIPs are excluded. Keep generated archives out of commits. GitHub's normal source ZIP is also immediately usable because runtime/generated files are committed.
 
 Follow [distribution](docs/distribution.md), [versioning](docs/versioning.md) and [contribution](CONTRIBUTING.md) guidance. Pin immutable `vMAJOR.MINOR.PATCH` tags or commits in consumers; do not silently track the default branch.
 

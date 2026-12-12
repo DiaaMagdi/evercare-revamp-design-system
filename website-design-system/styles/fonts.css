@@ -1,0 +1,33 @@
+@font-face {
+  font-family: Fraunces;
+  src: url("../assets/fraunces-latin-opsz-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Fraunces;
+  src: url("../assets/fraunces-latin-opsz-italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: Jost;
+  src: url("../assets/jost-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Amiri;
+  src: url("../assets/amiri-arabic-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  src: url("../assets/ibm-plex-sans-arabic-arabic-400-normal.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}

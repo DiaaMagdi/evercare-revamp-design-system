@@ -1,0 +1,22 @@
+{
+  "base": "package root",
+  "controls": [
+    {"name":"Actions","selector":".button, .text-link, .arrow-link","example":"design-system.html#actions","behavior":"native"},
+    {"name":"Fields","selector":".field, .check","example":"design-system.html#forms","behavior":"native"},
+    {"name":"Cards","selector":".card","example":"design-system.html#cards","behavior":"native"},
+    {"name":"Disclosure","selector":"details.accordion","example":"examples/longevity.html#faq","behavior":"native"},
+    {"name":"Tabs","selector":".tabs","example":"design-system.html#components","behavior":"init"},
+    {"name":"Dialog","selector":"dialog.dialog","example":"design-system.html#components","behavior":"init"}
+  ],
+  "sections": [
+    {"name":"Overlay hero","selector":".section-hero","example":"examples/longevity.html","mobile":"Keep the text over the dark overlay."},
+    {"name":"Service collection","selector":".grid.three","example":"design-system.html#cards","mobile":"Stack cards."},
+    {"name":"Four steps","selector":".grid.four .step","example":"examples/sections.html#steps","mobile":"Keep steps in source order."},
+    {"name":"Image and copy","selector":".grid.split","example":"examples/sections.html#split","mobile":"Stack the image and copy."},
+    {"name":"Journal selection","selector":".card.article","example":"design-system.html#cards","mobile":"Place category before title."},
+    {"name":"FAQ","selector":".reading .accordion","example":"examples/longevity.html#faq","mobile":"Allow questions to wrap."},
+    {"name":"Dark spotlight","selector":".section.dark","example":"examples/sections.html#spotlight","mobile":"Keep one action."},
+    {"name":"Accreditation strip","selector":".grid.strip","example":"design-system.html#patterns","mobile":"Wrap the approved marks.","status":"Layout only. Supply approved marks and claims."}
+  ],
+  "appProvided":["Mobile menu","Cart drawer","Price selector","Booking transaction"]
+}

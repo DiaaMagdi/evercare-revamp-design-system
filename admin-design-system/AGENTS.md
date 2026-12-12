@@ -51,12 +51,13 @@ Run from the repository root (Python 3.9+ standard library only):
 python3 tools/build.py --check
 python3 tools/validate.py
 python3 -m unittest discover -s tests -v
-python3 tools/package.py
 ```
 
 Check JavaScript syntax with Node when available. For UI changes, serve the repo with `python3 -m http.server 8765`, use the browser checks described in `docs/consuming.md`, and test affected interactions at the documented widths. Verify standalone-file use and a nested URL prefix after changes to assets/paths. Record exact tests and remaining limitations; do not call automated checks WCAG certification.
 
 ## Versioning and sharing
+
+Use the source directory as the complete handoff. Create a ZIP only when you need to share it. See [distribution](docs/distribution.md).
 
 `design-system.json.version` is the only authoritative release version. Use semantic `MAJOR.MINOR.PATCH` and Git tag `vMAJOR.MINOR.PATCH`; never move a released tag. Public contracts include token names/meanings, entrypoint paths, reusable classes/markup, JS usage, assets and UX behavior. Breaking changes need a major release and migration guidance. See `docs/versioning.md` for examples, deprecation and release steps.
 

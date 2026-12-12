@@ -30,12 +30,3 @@ jobs:
           done
       - name: Verify portability and safe vendor updates
         run: python3 -m unittest discover -s tests -v
-      - name: Package complete versioned handoff
-        run: python3 tools/package.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: evercare-design-system
-          path: |
-            dist/*.zip
-            dist/*.sha256
-          if-no-files-found: error

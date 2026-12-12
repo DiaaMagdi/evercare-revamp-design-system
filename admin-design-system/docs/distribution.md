@@ -25,6 +25,6 @@ Find the versioned ZIP and checksum in `dist/`. The package contains one self-co
 
 Copy or extract **this entire directory, including dotfiles**, to the intended checkout location. Treat its contents as the repository root; do not require the surrounding newsletter/storefront project. Initialize Git there if needed, review `git status` to confirm generated archives/local settings are ignored, and commit the source. Connect the actual repository URL chosen by the owner and push when authorized.
 
-`.github/workflows/validate.yml` runs when this directory is the repository root. It checks generated-file drift, tokens/assets/contracts, syntax, portability/update behavior and ZIP packaging. It uploads the complete ZIP/checksum as CI artifacts; it does not publish a site or GitHub release.
+`.github/workflows/validate.yml` runs when this directory is the repository root. It checks generated files, tokens, assets, component contracts, syntax and portability. The portability tests check ZIP packaging in a temporary directory.
 
 For other projects, use [consuming.md](consuming.md). For tags/upgrades, use [versioning.md](versioning.md). Read [AGENTS.md](../AGENTS.md) first when handing this repository to a coding agent.

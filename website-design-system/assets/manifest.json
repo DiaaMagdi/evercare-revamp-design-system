@@ -1,0 +1,88 @@
+{
+  "base": "package root",
+  "files": [
+    {
+      "path": "assets/amiri-arabic-400-normal.woff2",
+      "role": "font",
+      "source": "@fontsource/amiri@5.3.1",
+      "license": "OFL-1.1",
+      "notice": "licenses/amiri.txt"
+    },
+    {
+      "path": "assets/cryotherapy.jpg",
+      "role": "photo",
+      "source": "Supplied Evercare website reference",
+      "license": "See LICENSE.md. External redistribution rights unverified."
+    },
+    {
+      "path": "assets/diagnostics-hero.jpg",
+      "role": "photo",
+      "source": "Supplied Evercare website reference",
+      "license": "See LICENSE.md. External redistribution rights unverified."
+    },
+    {
+      "path": "assets/drips-hero.jpg",
+      "role": "photo",
+      "source": "Supplied Evercare website reference",
+      "license": "See LICENSE.md. External redistribution rights unverified."
+    },
+    {
+      "path": "assets/evercare-logo.png",
+      "role": "logo",
+      "source": "Supplied Evercare website reference",
+      "license": "See LICENSE.md. External redistribution rights unverified."
+    },
+    {
+      "path": "assets/fraunces-latin-opsz-italic.woff2",
+      "role": "font",
+      "source": "@fontsource-variable/fraunces@5.3.0",
+      "license": "OFL-1.1",
+      "notice": "licenses/fraunces.txt"
+    },
+    {
+      "path": "assets/fraunces-latin-opsz-normal.woff2",
+      "role": "font",
+      "source": "@fontsource-variable/fraunces@5.3.0",
+      "license": "OFL-1.1",
+      "notice": "licenses/fraunces.txt"
+    },
+    {
+      "path": "assets/hero.jpg",
+      "role": "photo",
+      "source": "Supplied Evercare website reference",
+      "license": "See LICENSE.md. External redistribution rights unverified."
+    },
+    {
+      "path": "assets/ibm-plex-sans-arabic-arabic-400-normal.woff2",
+      "role": "font",
+      "source": "@fontsource/ibm-plex-sans-arabic@5.3.1",
+      "license": "OFL-1.1",
+      "notice": "licenses/ibm-plex-sans-arabic.txt"
+    },
+    {
+      "path": "assets/jost-latin-wght-normal.woff2",
+      "role": "font",
+      "source": "@fontsource-variable/jost@5.3.0",
+      "license": "OFL-1.1",
+      "notice": "licenses/jost.txt"
+    },
+    {
+      "path": "assets/legs-restless.webp",
+      "role": "photo",
+      "source": "Supplied Evercare website reference",
+      "license": "See LICENSE.md. External redistribution rights unverified."
+    },
+    {
+      "path": "assets/partnerships-hero.jpg",
+      "role": "photo",
+      "source": "Supplied Evercare website reference",
+      "license": "See LICENSE.md. External redistribution rights unverified."
+    },
+    {
+      "path": "assets/therapy-hbot.jpg",
+      "role": "photo",
+      "source": "Supplied Evercare website reference",
+      "license": "See LICENSE.md. External redistribution rights unverified."
+    }
+  ]
+}

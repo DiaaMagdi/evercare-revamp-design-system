@@ -1,0 +1,23 @@
+name: Verify website design system
+on:
+  pull_request:
+    paths: ['website-design-system/**', '.github/workflows/verify-website-design-system.yml']
+  push:
+    paths: ['website-design-system/**', '.github/workflows/verify-website-design-system.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run check
+        working-directory: website-design-system

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>المحاليل الوريدية في المنزل | ايفركير</title>
+    <link rel="stylesheet" href="../styles/evercare.css">
+  </head>
+  <body class="evercare-web">
+    <a class="skip" href="#faq">انتقل إلى الأسئلة الشائعة</a>
+    <main>
+      <section class="section-hero">
+        <img src="../assets/drips-hero.jpg" alt="">
+        <div class="hero-content">
+          <span class="eyebrow">ايفركير · الرعاية المنزلية</span>
+          <h1>المحاليل الوريدية في منزلك</h1>
+          <p>تعرّف على خطوات الزيارة المنزلية وطرق حجز موعدك.</p>
+          <button type="button" class="button cream" data-ec-open="visit" aria-haspopup="dialog">كيف أحجز موعدًا؟</button>
+        </div>
+      </section>
+      <section class="section alt" id="faq">
+        <div class="reading">
+          <div class="intro">
+            <span class="eyebrow">الأسئلة الشائعة</span>
+            <h2>لديك استفسار؟ تجد إجابته هنا</h2>
+          </div>
+          <details class="accordion" name="questions">
+            <summary>كيف يمكنني حجز الموعد؟</summary>
+            <p>يمكنك الحجز عبر الموقع أو التواصل مع فريق ايفركير على واتساب.</p>
+          </details>
+          <details class="accordion" name="questions">
+            <summary>ما طرق الدفع المتاحة؟</summary>
+            <p>يمكنك الدفع ببطاقة مدى أو فيزا، أو عبر آبل باي، أو عند تقديم الخدمة.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <dialog class="dialog" id="visit" aria-labelledby="visit-title">
+      <div class="dialog-head">
+        <h2 id="visit-title">حجز الزيارة المنزلية</h2>
+        <button class="close" type="button" data-ec-close aria-label="إغلاق">×</button>
+      </div>
+      <div class="dialog-content">
+        <p>اختر الخدمة والمدينة والتاريخ المناسب عبر الموقع، أو تواصل مع فريق ايفركير على واتساب.</p>
+      </div>
+    </dialog>
+    <script src="../scripts/interactions.js"></script>
+    <script>EvercareWeb.init(document.body)</script>
+  </body>
+</html>

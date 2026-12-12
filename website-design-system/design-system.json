@@ -1,0 +1,16 @@
+{
+  "versionSource": "package.json",
+  "agentInstructions": "AGENTS.md",
+  "reference": "design-system.html",
+  "scope": ".evercare-web",
+  "tokens": "tokens/tokens.json",
+  "stylesheet": "styles/evercare.css",
+  "components": "styles/components.css",
+  "interactions": "scripts/interactions.js",
+  "assetManifest": "assets/manifest.json",
+  "contracts": "docs/components.json",
+  "uxRules": "docs/usage.md",
+  "starter": "examples/longevity.html",
+  "brief": "resources/section-brief-template.md",
+  "sectionPrompt": "resources/section-creation-prompt.md"
+}

@@ -20,9 +20,9 @@ Deprecations must name the replacement in the changelog/spec, retain the old con
 2. Update version/released date in `design-system.json`; add `CHANGELOG.md` notes and migration guidance. Keep version-policy examples accurate when the current prepared release changes.
 3. Run `python3 tools/build.py`, then `python3 tools/build.py --check`, `python3 tools/validate.py` and `python3 -m unittest discover -s tests -v`.
 4. For changed UI, run browser checks, keyboard interactions and relevant accessibility checks. Record results and limitations in the audit.
-5. Run `python3 tools/package.py`. It writes `dist/evercare-admin-design-system-VERSION.zip` and `.zip.sha256`, checks CRC and every embedded file hash, and excludes Git metadata, local settings, environment files, caches and prior archives.
+5. Create a ZIP on demand with `python3 tools/package.py` if you need one for sharing. It writes the ZIP and checksum to `dist/` and checks the file hashes.
 6. Review and commit source plus generated runtime/spec files. Do not commit `dist/` archives or local locks. A tag should point to the exact reviewed source commit; rerun packaging from that clean checkout.
-7. When the owner publishes, tag the commit `vVERSION` and attach the ZIP/checksum to a GitHub release. The included CI workflow validates and uploads a build artifact; it does not publish a tag, public website or release automatically.
+7. When the owner publishes, tag the commit `vVERSION`. Attach a ZIP and checksum to the GitHub release if needed.
 8. Consumers read migration notes, verify their existing vendor lock, install/update the chosen release, review the diff and test their own workflows.
 
 The release SHA-256 helps detect corruption; distribution trust still comes from the repository owner and access controls. Preserve the asset-specific licensing scope in `LICENSE.md`.
