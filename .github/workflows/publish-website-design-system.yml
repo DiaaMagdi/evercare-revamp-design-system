@@ -10,6 +10,10 @@ on:
         description: Version to publish from the default branch
         required: true
         type: string
+      verify_only:
+        description: Verify an already published version
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -46,6 +50,7 @@ jobs:
           npm run check
           echo "version=$version" >> "$GITHUB_OUTPUT"
       - name: Publish public version
+        if: github.event_name != 'workflow_dispatch' || !inputs.verify_only
         run: |
           if [ -z "$NODE_AUTH_TOKEN" ]; then
             echo "::error::Add the NPM_TOKEN repository secret before publishing."
@@ -70,7 +75,8 @@ jobs:
           consumer=$(mktemp -d)
           cd "$consumer"
           npm init --yes >/dev/null
-          npm install --userconfig=/dev/null --globalconfig=/dev/null --registry=https://registry.npmjs.org --save-exact --ignore-scripts --no-audit --no-fund "@diaamagdi/evercare-website-design-system@$WEBSITE_PACKAGE_VERSION"
+          touch "$consumer/user.npmrc" "$consumer/global.npmrc"
+          npm install --userconfig="$consumer/user.npmrc" --globalconfig="$consumer/global.npmrc" --registry=https://registry.npmjs.org --save-exact --ignore-scripts --no-audit --no-fund "@diaamagdi/evercare-website-design-system@$WEBSITE_PACKAGE_VERSION"
           node --input-type=module <<'JS'
           import assert from 'node:assert/strict';
           import { createRequire } from 'node:module';
