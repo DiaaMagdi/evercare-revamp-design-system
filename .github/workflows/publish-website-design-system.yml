@@ -1,20 +1,26 @@
-name: Publish private website design system package
+name: Publish website design system to npm
 
 on:
   push:
     tags:
       - 'website-v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to publish from the default branch
+        required: true
+        type: string
 
 permissions:
   contents: read
 
 jobs:
   publish:
+    if: github.event_name == 'push' || github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    permissions:
-      contents: read
-      packages: write
+    outputs:
+      version: ${{ steps.check.outputs.version }}
     defaults:
       run:
         working-directory: website-design-system
@@ -25,39 +31,47 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-          registry-url: https://npm.pkg.github.com
-          scope: '@diaamagdi'
-      - name: Check release tag and package
+          registry-url: https://registry.npmjs.org
+      - name: Check release version and package
+        id: check
+        env:
+          REQUESTED_VERSION: ${{ inputs.version }}
         run: |
           version=$(node -p 'require("./package.json").version')
-          test "$GITHUB_REF_NAME" = "website-v$version"
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            test "$REQUESTED_VERSION" = "$version"
+          else
+            test "$GITHUB_REF_NAME" = "website-v$version"
+          fi
           npm run check
-      - name: Publish private version
-        run: npm publish --access=restricted --registry=https://npm.pkg.github.com
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Publish public version
+        run: |
+          if [ -z "$NODE_AUTH_TOKEN" ]; then
+            echo "::error::Add the NPM_TOKEN repository secret before publishing."
+            exit 1
+          fi
+          npm publish --access=public --registry=https://registry.npmjs.org
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
   verify-registry-install:
     needs: publish
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    permissions:
-      contents: read
-      packages: read
     steps:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-          registry-url: https://npm.pkg.github.com
-          scope: '@diaamagdi'
-      - name: Install the released version into an empty project
+      - name: Install the released version without credentials
+        env:
+          WEBSITE_PACKAGE_VERSION: ${{ needs.publish.outputs.version }}
         run: |
-          version=${GITHUB_REF_NAME#website-v}
           consumer=$(mktemp -d)
           cd "$consumer"
           npm init --yes >/dev/null
-          npm install --save-exact --ignore-scripts --no-audit --no-fund "@diaamagdi/evercare-website-design-system@$version"
-          WEBSITE_PACKAGE_VERSION="$version" node --input-type=module <<'JS'
+          npm install --userconfig=/dev/null --globalconfig=/dev/null --registry=https://registry.npmjs.org --save-exact --ignore-scripts --no-audit --no-fund "@diaamagdi/evercare-website-design-system@$WEBSITE_PACKAGE_VERSION"
+          node --input-type=module <<'JS'
           import assert from 'node:assert/strict';
           import { createRequire } from 'node:module';
           import { readFileSync } from 'node:fs';
@@ -70,5 +84,3 @@ jobs:
           assert.match(readFileSync(require.resolve(name + '/styles.css'), 'utf8'), /components\.css/);
           assert.ok(readFileSync(require.resolve(name + '/assets/evercare-logo.png')).length);
           JS
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

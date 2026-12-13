@@ -10,13 +10,7 @@ For local use, run `npm pack` in the website source directory. Install the resul
 npm install --save-exact /path/to/diaamagdi-evercare-website-design-system-0.1.0.tgz
 ```
 
-To install a private release, add this line to the app's `.npmrc`:
-
-```ini
-@diaamagdi:registry=https://npm.pkg.github.com
-```
-
-On a developer machine, sign in with `npm login --scope=@diaamagdi --registry=https://npm.pkg.github.com --auth-type=legacy`. Use your GitHub username and a classic personal access token with `read:packages` as the password. Keep credentials outside Git. In an authorized GitHub Actions workflow, use its `GITHUB_TOKEN` with `packages: read`.
+Install the public release from the app directory.
 
 ```sh
 npm install --save-exact @diaamagdi/evercare-website-design-system@0.1.0
@@ -54,4 +48,4 @@ Use Node 22 and npm. Run `npm run build` after token edits. Run `npm run check` 
 
 Use [package.json](package.json) for the version. Update the [change log](CHANGELOG.md) and install examples together. Use a patch for compatible corrections, a minor release for additions and a major release for breaking changes. Document replacements for changed exports, selectors, token meanings and interaction behavior. Pin each upgrade and review the affected page before rollout.
 
-Push a tag matching the version in `package.json`, such as `website-v0.1.0`. The source repository's **Publish private website design system package** workflow checks the tagged files, publishes them to GitHub Packages and verifies a fresh registry install.
+For new versions, push a tag matching the version in `package.json`. To publish version `0.1.0` to npmjs.com, run **Publish website design system to npm** manually from the default branch and enter `0.1.0`. The workflow uses the repository's `NPM_TOKEN` to publish and verifies a fresh install without credentials.

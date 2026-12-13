@@ -8,7 +8,7 @@
     "url": "git+https://github.com/DiaaMagdi/evercare-revamp-design-system.git",
     "directory": "website-design-system"
   },
-  "publishConfig": {"registry": "https://npm.pkg.github.com", "access": "restricted"},
+  "publishConfig": {"registry": "https://registry.npmjs.org", "access": "public"},
   "style": "./styles/evercare.css",
   "exports": {
     ".": "./scripts/interactions.js",
