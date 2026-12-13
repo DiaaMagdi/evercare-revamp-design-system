@@ -76,7 +76,18 @@ jobs:
           cd "$consumer"
           npm init --yes >/dev/null
           touch "$consumer/user.npmrc" "$consumer/global.npmrc"
-          npm install --userconfig="$consumer/user.npmrc" --globalconfig="$consumer/global.npmrc" --registry=https://registry.npmjs.org --save-exact --ignore-scripts --no-audit --no-fund "@diaamagdi/evercare-website-design-system@$WEBSITE_PACKAGE_VERSION"
+          versioned_package="@diaamagdi/evercare-website-design-system@$WEBSITE_PACKAGE_VERSION"
+          for attempt in {1..12}; do
+            if npm view "$versioned_package" version --prefer-online --userconfig="$consumer/user.npmrc" --globalconfig="$consumer/global.npmrc" --registry=https://registry.npmjs.org; then
+              break
+            fi
+            if [ "$attempt" -eq 12 ]; then
+              echo "::error::The release is still unavailable on the public registry."
+              exit 1
+            fi
+            sleep 10
+          done
+          npm install --prefer-online --userconfig="$consumer/user.npmrc" --globalconfig="$consumer/global.npmrc" --registry=https://registry.npmjs.org --save-exact --ignore-scripts --no-audit --no-fund "$versioned_package"
           node --input-type=module <<'JS'
           import assert from 'node:assert/strict';
           import { createRequire } from 'node:module';
