@@ -65,3 +65,30 @@
   --card-pad: var(--space-6);
 }
 }
+.evercare-web.lp-page {
+  --lp-heading: 24px;
+  --lp-title: 18px;
+  --lp-body: 16px;
+  --lp-label: 14px;
+  --lp-button: 14px;
+  --gutter: var(--space-4);
+  --section-pad: var(--space-10);
+  --header-height: 64px;
+}
+@media (min-width: 640px) {
+.evercare-web.lp-page {
+  --lp-heading: 32px;
+  --lp-title: 20px;
+  --section-pad: var(--space-20);
+  --gutter: var(--space-6);
+}
+}
+@media (min-width: 1024px) {
+.evercare-web.lp-page {
+  --lp-heading: 40px;
+  --lp-title: 22px;
+  --lp-button: 16px;
+  --header-height: 72px;
+  --gutter: var(--space-10);
+}
+}

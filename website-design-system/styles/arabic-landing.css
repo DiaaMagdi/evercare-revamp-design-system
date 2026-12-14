@@ -1,0 +1,96 @@
+/* Arabic landing pages. Use the scope on the element that owns lang and dir. */
+.evercare-web.lp-page {
+  --booking-width: 8rem;
+  font: 400 var(--lp-body)/1.65 var(--font-body-ar);
+  text-align: start;
+
+  & :lang(ar) { text-transform: none; letter-spacing: normal; }
+  & :is(h1,h2,h3,h4) { text-wrap: balance; }
+  & :is(h1,h2,.lp-heading) { font: 400 var(--lp-heading)/1.45 var(--font-display-ar); }
+  & :is(h3,h4,.lp-title) { font: 600 var(--lp-title)/1.5 var(--font-body-ar); }
+  & p { text-wrap: pretty; font-size: var(--lp-body); }
+  & :is(label,small,.eyebrow,.lp-label) { font-size: var(--lp-label); }
+  & .lp-container { width: min(100%, calc(var(--container-page) + 2 * var(--gutter))); margin-inline: auto; padding-inline: var(--gutter); }
+  & .lp-section { padding-block: var(--section-pad); }
+  & .lp-intro { margin-block-end: var(--space-6); }
+  & .lp-intro .eyebrow + :is(h1,h2) { margin-block-start: var(--space-2); }
+  & .lp-intro :is(h1,h2) + p { margin-block-start: var(--space-3); }
+  & .lp-title + p, & h3 + p { margin-block-start: var(--space-1); }
+  & .lp-actions { margin-block-start: var(--space-6); }
+  & .centered { text-align: center; margin-inline: auto; }
+  & .lp-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-4); }
+  & .lp-header { background: var(--color-background-secondary); }
+  & .lp-header .lp-container { display: flex; align-items: center; justify-content: space-between; height: var(--header-height); }
+  & .lp-header img { height: 40px; width: auto; }
+  & .button, & .lp-chip {
+    display: inline-flex; justify-content: center; align-items: center; gap: var(--space-2);
+    height: 48px; min-height: 48px; padding: 0 var(--space-4); border: 1px solid currentColor;
+    border-radius: 2px; white-space: nowrap; text-decoration: none;
+    font: 500 var(--lp-button)/1.4 var(--font-body-ar);
+    color: var(--color-text-primary); background: transparent;
+  }
+  & .button.solid, & .lp-chip:has(:checked) { color: var(--color-text-inverse); background: var(--color-brand-primary); border-color: transparent; }
+  & .button.cream { color: var(--color-text-primary); background: var(--color-background-secondary); border-color: transparent; }
+  & .button.whatsapp { color: white; background: #256344; border-color: transparent; }
+  & .button.outline { color: inherit; }
+  & .button.outline:hover { background: color-mix(in srgb,currentColor 8%,transparent); }
+  & :is(.button,.lp-chip):hover { filter: brightness(.92); }
+  & :is(.button,.lp-chip):active { filter: brightness(.83); transform: translateY(1px); }
+  & :is(.button.solid,.button.cream,.lp-chip)::after {
+    content: ""; width: 16px; height: 16px; flex: none; background: currentColor;
+    clip-path: polygon(0 50%,42% 8%,51% 17%,24% 44%,100% 44%,100% 56%,24% 56%,51% 83%,42% 92%);
+    transition: translate .15s;
+  }
+  & :is(.button.solid,.button.cream,.lp-chip):hover::after { translate: -2px; }
+  & :is(.button.solid,.button.cream,.lp-chip):dir(ltr)::after { rotate: 180deg; }
+  & :is(.button.solid,.button.cream,.lp-chip):dir(ltr):hover::after { translate: 2px; }
+  & .lp-header .button { position: relative; min-height: 40px; height: 40px; }
+  & .lp-header .button::before { content: ""; position: absolute; inset: -2px 0; }
+  & :is(.lp-products,.lp-steps,.lp-reviews,.lp-chips) { display: grid; gap: var(--space-4); padding: 0; margin: 0; }
+  & .lp-product { display: grid; grid-template-columns: 72px minmax(0,1fr); align-content: start; gap: var(--space-4); border: var(--border-hairline); padding: var(--space-4); }
+  & .lp-product img { width: 72px; height: 72px; object-fit: contain; }
+  & .lp-purchase { grid-column: 1/-1; display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-2); border-block-start: var(--border-hairline); padding-block-start: var(--space-4); }
+  & .lp-purchase .button { inline-size: var(--booking-width); flex: none; }
+  & .lp-steps { list-style: none; counter-reset: step; }
+  & .lp-steps li { display: grid; grid-template-columns: auto 1fr; align-content: start; align-items: baseline; gap: var(--space-1) var(--space-2); counter-increment: step; }
+  & .lp-steps li::before { content: counter(step, arabic-indic); color: var(--color-accent-text); font: 600 var(--lp-title)/1.5 var(--font-body-ar); }
+  & .lp-steps p { grid-column: 2; margin: 0; }
+  & .lp-trust { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0,1fr); list-style: none; margin: 0; padding: 0; }
+  & .lp-trust li { padding-inline: var(--space-2); text-align: center; }
+  & .lp-trust li + li { border-inline-start: var(--border-hairline); }
+  & .lp-chips { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  & .lp-chip { position: relative; background: var(--color-background-secondary); border-color: var(--color-border-strong); cursor: pointer; }
+  & .lp-chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  & .lp-chip:has(:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  & .lp-note { display: flex; gap: var(--space-2); align-items: center; padding: var(--space-3) var(--space-4); border: var(--border-hairline); background: var(--color-background-secondary); font-weight: 500; }
+  & .lp-note svg { width: 16px; height: 16px; color: var(--color-accent-text); flex: none; }
+  & .lp-call { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
+}
+@media (width < 640px) {
+  .evercare-web.lp-page .lp-actions .button, .evercare-web.lp-page .lp-row > * { width: 100%; }
+}
+@media (width < 1024px) {
+  /* For odd counts, lead with a full-width choice, then use pairs. */
+  .evercare-web.lp-page .lp-chips:has(> :last-child:nth-child(odd)) > :first-child { grid-column: 1/-1; }
+}
+@media (width >= 1024px) {
+  .evercare-web.lp-page {
+    & :is(.lp-products,.lp-steps,.lp-reviews) { grid-template-columns: repeat(6,minmax(0,1fr)); }
+    & :is(.lp-products,.lp-steps,.lp-reviews) > * { grid-column: span 2; }
+    & :is(.lp-products,.lp-steps,.lp-reviews):has(> :last-child:nth-child(3n+1)) > :nth-last-child(-n+4),
+    & :is(.lp-products,.lp-steps,.lp-reviews):has(> :last-child:nth-child(3n+2)) > :nth-last-child(-n+2) { grid-column: span 3; }
+    & .lp-product { grid-template-columns: 1fr; grid-row: span 3; grid-template-rows: subgrid; }
+    & .lp-product img { width: 100%; height: auto; aspect-ratio: 4/3; }
+    & .lp-chips { grid-template-columns: repeat(4,minmax(0,1fr)); }
+    & .lp-chips:has(> :last-child:nth-child(4n+1)) > :nth-last-child(3) { grid-column: span 2; }
+    & .lp-chips:has(> :last-child:nth-child(4n+1)) > :nth-last-child(-n+2) { grid-column: span 2; }
+  }
+}
+.evercare-web.lp-page .lp-section.section { padding-inline: 0; }
+.evercare-web.lp-page .lp-note { margin-block-start: var(--space-6); }
+.evercare-web.lp-page :is(.button,.lp-chip):lang(ar) {
+  font-size: var(--lp-button);
+  letter-spacing: normal;
+  text-transform: none;
+}
+.evercare-web.lp-page .eyebrow:lang(ar) { font-size: var(--lp-label); }

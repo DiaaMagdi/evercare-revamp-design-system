@@ -28,3 +28,19 @@ Set the primary action target to at least 44 × 44 CSS pixels. Use native elemen
 The navigation mockup illustrates the layout. The host app provides the menu, cart, price selection, booking steps and service requests. For a drawer, contain focus and restore it on close. For price changes, announce the updated price and selection. For a failed request, preserve the user's input and offer a retry.
 
 The Arabic example adapts the existing longevity landing page's hero and booking FAQ. Its dialog gives instructions. It sends no data. Connect the existing booking action in the host project and verify current payment information before launch.
+
+## Arabic landing pages
+
+Set `lang="ar" dir="rtl" class="evercare-web lp-page"` on the page. Use one `.lp-container` inside the header and each section. Use `.centered` only for a complete standalone block. Use `.lp-row` for baseline groups and `.lp-actions` for section actions.
+
+| Width | Heading / title / button | Section padding | Header |
+|---|---|---|---|
+| Under 640 px | 24 / 18 / 14 px | 40 px | 64 px |
+| 640–1023 px | 32 / 20 / 14 px | 80 px | 64 px |
+| From 1024 px | 40 / 22 / 16 px | 80 px | 72 px |
+
+Use 16 px body text and 14 px labels. Use the display face for headings and the sans face for titles. Use spacing of 4, 8, 12, 16, 24, 40 and 80 px. Put one main action in each group. Use solid on light sections, cream on dark sections, outline for secondary actions and whatsapp for WhatsApp. Set --booking-width once per product list when the label needs more room.
+
+Use an ordered list for steps and native radio inputs for exclusive chips. Use real prices, approved reviews and a working booking destination in the app. The example uses specimen content. For a single item, use a standalone block. For larger lists, the grid balances the last rows automatically.
+
+[Component markup](../examples/arabic-landing.html) · [Approved Tabuk revision](https://github.com/DiaaMagdi/evercare-lp-tabuk/tree/f8d3217/src/components/lp)

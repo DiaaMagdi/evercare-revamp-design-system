@@ -1,5 +1,9 @@
 # Changes
 
+## 0.2.0 · 14 December 2026
+
+Added the Arabic landing page layout from Tabuk round 3. Use the lp-page class for responsive type, spacing, headers, actions, product cards, steps, reviews, trust strips, choice chips, notes and telephone links.
+
 ## 0.1.0 · 12 December 2026
 
 - Published publicly on npmjs.com.
