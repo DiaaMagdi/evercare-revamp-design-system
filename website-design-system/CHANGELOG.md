@@ -1,5 +1,10 @@
 # Changes
 
+## 0.2.1 · 14 December 2026
+
+- Raised the shared booking button minimum to 10rem and allowed longer labels to expand.
+- Displayed Arabic landing page step numbers as 01, 02, 03 in left-to-right order.
+
 ## 0.2.0 · 14 December 2026
 
 Added the Arabic landing page layout from Tabuk round 3. Use the lp-page class for responsive type, spacing, headers, actions, product cards, steps, reviews, trust strips, choice chips, notes and telephone links.
